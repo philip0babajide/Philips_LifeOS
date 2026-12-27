@@ -1,2 +1,2 @@
-# Philip-s-LifeOS
-Life Operating system to help organize projects, goals and timelines. Built with AI
+# Philips-LifeOS
+Life Operating System to help organize projects, goals and timelines. Built with AI
